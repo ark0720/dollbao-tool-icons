@@ -142,6 +142,13 @@ const GLYPH = {
     <path d="M-70,-80 h140 a36,36 0 0 1 36,36 v78 a36,36 0 0 1 -36,36 h-96 l-42,34 v-34 a36,36 0 0 1 -36,-36 v-78 a36,36 0 0 1 34,-36 z" stroke-width="13" ${O}/>
     <path d="M-30,-34 a30,30 0 1 1 46,26 q-16,10 -16,28" fill="none" stroke-width="17" stroke-linecap="round" ${A}/>
     <circle cx="0" cy="46" r="11" fill="${ac}"/>`,
+  doc_seal: (S, T, O, A, ac) => `
+    <path d="M-100,-96 h92 l42,42 v146 h-134 z" ${T}/><path d="M-100,-96 h92 l42,42 v146 h-134 z" stroke-width="12" ${O}/>
+    <path d="M-8,-96 v42 h42" stroke-width="12" ${O}/>
+    <line x1="-74" y1="-40" x2="-30" y2="-40" stroke-width="10" ${O}/><line x1="-74" y1="-12" x2="6" y2="-12" stroke-width="10" ${O}/>
+    <rect x="14" y="48" width="86" height="40" rx="8" stroke-width="9" ${A}/><line x1="34" y1="68" x2="80" y2="68" stroke-width="8" ${A}/>
+    <circle cx="57" cy="-58" r="22" ${S}/><rect x="47" y="-42" width="20" height="32" ${S}/>
+    <rect x="18" y="-14" width="78" height="30" rx="10" ${S}/>`,
 };
 
 const TOOLS = [
@@ -167,6 +174,7 @@ const TOOLS = [
   { id: 'inventory-report', title: 'Div4 庫存報表小幫手',    div: 'div4',  glyph: 'box_table',       label: '庫報', status: 'live' },
   { id: 'im-hub',          title: 'Div2B 即時通訊整合',     div: 'div2b', glyph: 'chat_link',       label: '通訊', status: 'wip' },
   { id: 'parcel-post',     title: 'Div4 物流包裹與郵局寄件小幫手', div: 'div4', glyph: 'parcel_label',   label: '包裹', status: 'wip' },
+  { id: 'contract-seal',   title: 'Div7 合約文件用印小幫手', div: 'div7', glyph: 'doc_seal',        label: '用印', status: 'wip' },
 ];
 
 const isCJK = s => /[㐀-鿿]/.test(s);

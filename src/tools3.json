@@ -213,6 +213,14 @@
       "glyph": "parcel_label",
       "label": "包裹",
       "status": "wip"
+    },
+    {
+      "id": "contract-seal",
+      "title": "Div7 合約文件用印小幫手",
+      "div": "div7",
+      "glyph": "doc_seal",
+      "label": "用印",
+      "status": "wip"
     }
   ]
 }
