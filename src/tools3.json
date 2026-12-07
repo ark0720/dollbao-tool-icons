@@ -216,7 +216,7 @@
     },
     {
       "id": "contract-seal",
-      "title": "Div7 合約文件用印小幫手",
+      "title": "Div7 文件歸檔與用印小幫手",
       "div": "div7",
       "glyph": "doc_seal",
       "label": "用印",

@@ -174,7 +174,7 @@ const TOOLS = [
   { id: 'inventory-report', title: 'Div4 庫存報表小幫手',    div: 'div4',  glyph: 'box_table',       label: '庫報', status: 'live' },
   { id: 'im-hub',          title: 'Div2B 即時通訊整合',     div: 'div2b', glyph: 'chat_link',       label: '通訊', status: 'wip' },
   { id: 'parcel-post',     title: 'Div4 物流包裹與郵局寄件小幫手', div: 'div4', glyph: 'parcel_label',   label: '包裹', status: 'wip' },
-  { id: 'contract-seal',   title: 'Div7 合約文件用印小幫手', div: 'div7', glyph: 'doc_seal',        label: '用印', status: 'wip' },
+  { id: 'contract-seal',   title: 'Div7 文件歸檔與用印小幫手', div: 'div7', glyph: 'doc_seal',        label: '用印', status: 'wip' },
 ];
 
 const isCJK = s => /[㐀-鿿]/.test(s);

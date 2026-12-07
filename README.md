@@ -41,6 +41,6 @@
 | utm | Div2A UTM 分析（開發中） | Div2A | UTM |
 | ads-traffic | 官網廣告成效與流量分析（開發中） | Div2A | 廣告 |
 | im-hub | Div2B 即時通訊整合（開發中） | Div2B | 通訊 |
-| contract-seal | Div7 合約文件用印小幫手（開發中） | Div7 | 用印 |
+| contract-seal | Div7 文件歸檔與用印小幫手（開發中） | Div7 | 用印 |
 
 ![preview](preview.png)
