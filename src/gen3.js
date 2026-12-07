@@ -149,6 +149,11 @@ const GLYPH = {
     <rect x="14" y="48" width="86" height="40" rx="8" stroke-width="9" ${A}/><line x1="34" y1="68" x2="80" y2="68" stroke-width="8" ${A}/>
     <circle cx="57" cy="-58" r="22" ${S}/><rect x="47" y="-42" width="20" height="32" ${S}/>
     <rect x="18" y="-14" width="78" height="30" rx="10" ${S}/>`,
+  inbox_tray: (S, T, O, A, ac) => `
+    <path d="M-56,-106 h112 a18,18 0 0 1 18,18 v44 a18,18 0 0 1 -18,18 h-40 l-16,20 l-16,-20 h-40 a18,18 0 0 1 -18,-18 v-44 a18,18 0 0 1 18,-18 z" ${S}/>
+    <circle cx="-30" cy="-66" r="9" fill="${ac}"/><circle cx="0" cy="-66" r="9" fill="${ac}"/><circle cx="30" cy="-66" r="9" fill="${ac}"/>
+    <path d="M-104,8 h54 l16,30 h68 l16,-30 h54 v66 a20,20 0 0 1 -20,20 h-168 a20,20 0 0 1 -20,-20 z" ${T}/>
+    <path d="M-104,8 h54 l16,30 h68 l16,-30 h54 v66 a20,20 0 0 1 -20,20 h-168 a20,20 0 0 1 -20,-20 z" stroke-width="13" ${O}/>`,
 };
 
 const TOOLS = [
@@ -175,6 +180,7 @@ const TOOLS = [
   { id: 'im-hub',          title: 'Div2B 即時通訊整合',     div: 'div2b', glyph: 'chat_link',       label: '通訊', status: 'wip' },
   { id: 'parcel-post',     title: 'Div4 物流包裹與郵局寄件小幫手', div: 'div4', glyph: 'parcel_label',   label: '包裹', status: 'wip' },
   { id: 'contract-seal',   title: 'Div7 文件歸檔與用印小幫手', div: 'div7', glyph: 'doc_seal',        label: '用印', status: 'wip' },
+  { id: 'feedback-hub',    title: 'Div7 小工具回報中心',    div: 'div7',  glyph: 'inbox_tray',      label: '回報', status: 'live' },
 ];
 
 const isCJK = s => /[㐀-鿿]/.test(s);

@@ -221,6 +221,14 @@
       "glyph": "doc_seal",
       "label": "用印",
       "status": "wip"
+    },
+    {
+      "id": "feedback-hub",
+      "title": "Div7 小工具回報中心",
+      "div": "div7",
+      "glyph": "inbox_tray",
+      "label": "回報",
+      "status": "live"
     }
   ]
 }
