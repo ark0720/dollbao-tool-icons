@@ -154,7 +154,7 @@
       "id": "counter-promo",
       "title": "Div2B 專櫃促銷活動管理",
       "div": "div2b",
-      "glyph": "megaphone",
+      "glyph": "tag_percent",
       "label": "促銷",
       "status": "wip"
     },

@@ -97,6 +97,13 @@ const GLYPH = {
     <path d="M-92,-72 h104 a14,14 0 0 1 10,4 l70,70 a10,10 0 0 1 0,14 l-70,70 a14,14 0 0 1 -10,4 h-104 a12,12 0 0 1 -12,-12 v-138 a12,12 0 0 1 12,-12 z" stroke-width="13" ${O}/>
     <circle cx="-66" cy="-38" r="12" fill="${ac}"/>
     <line x1="-52" y1="-6" x2="-52" y2="54" stroke-width="10" ${O}/><line x1="-30" y1="-6" x2="-30" y2="54" stroke-width="14" ${O}/><line x1="-6" y1="-6" x2="-6" y2="54" stroke-width="8" ${O}/><line x1="14" y1="-6" x2="14" y2="54" stroke-width="12" ${O}/>`,
+  tag_percent: (S, T, O, A, ac) => `
+    <g transform="rotate(-28)">
+    <path d="M-100,0 l48,-62 h130 a14,14 0 0 1 14,14 v96 a14,14 0 0 1 -14,14 h-130 z" ${T}/>
+    <path d="M-100,0 l48,-62 h130 a14,14 0 0 1 14,14 v96 a14,14 0 0 1 -14,14 h-130 z" stroke-width="13" ${O}/>
+    <circle cx="-56" cy="0" r="12" fill="${ac}"/>
+    <circle cx="2" cy="-22" r="13" stroke-width="11" ${O}/><circle cx="46" cy="22" r="13" stroke-width="11" ${O}/>
+    <line x1="48" y1="-34" x2="0" y2="34" stroke-width="12" ${O}/></g>`,
   megaphone: (S, T, O, A) => `
     <rect x="-98" y="-32" width="46" height="64" rx="10" fill="#fff" fill-opacity=".55"/>
     <path d="M-56,-32 l96,-56 v176 l-96,-56 z" ${S}/>
@@ -171,7 +178,7 @@ const TOOLS = [
   { id: 'budget-check',    title: 'Div3 每月預算核對小幫手', div: 'div3',  glyph: 'calendar_check',  label: '預算', status: 'live' },
   { id: 'budget-variance',  title: 'Div3 各部門預算差異小幫手', div: 'div3', glyph: 'delta_bars',     label: '差異', status: 'live' },
   { id: 'product-sot',     title: 'SoT 產品資料中心',       div: 'div7',  glyph: 'tag_barcode',     label: '產品', status: 'wip' },
-  { id: 'counter-promo',   title: 'Div2B 專櫃促銷活動管理', div: 'div2b', glyph: 'megaphone',       label: '促銷', status: 'wip' },
+  { id: 'counter-promo',   title: 'Div2B 專櫃促銷活動管理', div: 'div2b', glyph: 'tag_percent',     label: '促銷', status: 'wip' },
   { id: 'order-auto',      title: 'Div4 訂單自動處理小幫手', div: 'div4', glyph: 'order_gear',      label: '訂單', status: 'wip' },
   { id: 'receipts',        title: 'Div3 總收款報表',        div: 'div3',  glyph: 'receipt_cash',    label: '收款', status: 'wip' },
   { id: 'utm',             title: 'Div2A UTM 分析',         div: 'div2a', glyph: 'link',            label: 'UTM',  status: 'wip' },
