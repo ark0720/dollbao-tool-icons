@@ -43,5 +43,6 @@
 | im-hub | Div2B 即時通訊整合（開發中） | Div2B | 通訊 |
 | contract-seal | Div7 文件歸檔與用印小幫手（開發中） | Div7 | 用印 |
 | feedback-hub | Div7 小工具回報中心（處理頁） | Div7 | 回報 |
+| tools-portal | 逗寶小工具入口 | Div7 | 入口 |
 
 ![preview](preview.png)

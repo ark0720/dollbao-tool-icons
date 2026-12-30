@@ -229,6 +229,14 @@
       "glyph": "inbox_tray",
       "label": "回報",
       "status": "live"
+    },
+    {
+      "id": "tools-portal",
+      "title": "逗寶小工具入口",
+      "div": "div7",
+      "glyph": "app_grid",
+      "label": "入口",
+      "status": "live"
     }
   ]
 }

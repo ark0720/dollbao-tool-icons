@@ -26,6 +26,11 @@ const hexToUnit = hex => [1, 3, 5].map(i => (parseInt(hex.slice(i, i + 2), 16) /
 
 // 雙色調 glyph：S=實白、T=半透明白、O=白描邊、A=點綴色描邊、ac=點綴色
 const GLYPH = {
+  app_grid: (S, T, O, A, ac) => `
+    <rect x="-92" y="-92" width="82" height="82" rx="20" ${S}/>
+    <rect x="10" y="-92" width="82" height="82" rx="20" fill="#fff" fill-opacity=".55"/>
+    <rect x="-92" y="10" width="82" height="82" rx="20" fill="#fff" fill-opacity=".55"/>
+    <rect x="10" y="10" width="82" height="82" rx="20" fill="${ac}"/>`,
   coin_split: (S, T, O, A, ac) => `
     <circle cx="0" cy="-24" r="64" ${T}/><circle cx="0" cy="-24" r="64" stroke-width="15" ${O}/>
     <text x="0" y="6" text-anchor="middle" font-family="${SERIF_LAT}" font-weight="900" font-size="84" fill="#fff">$</text>
@@ -188,6 +193,7 @@ const TOOLS = [
   { id: 'parcel-post',     title: 'Div4 物流包裹與郵局寄件小幫手', div: 'div4', glyph: 'parcel_label',   label: '包裹', status: 'wip' },
   { id: 'contract-seal',   title: 'Div7 文件歸檔與用印小幫手', div: 'div7', glyph: 'doc_seal',        label: '用印', status: 'wip' },
   { id: 'feedback-hub',    title: 'Div7 小工具回報中心',    div: 'div7',  glyph: 'inbox_tray',      label: '回報', status: 'live' },
+  { id: 'tools-portal',    title: '逗寶小工具入口',         div: 'div7',  glyph: 'app_grid',        label: '入口', status: 'live' },
 ];
 
 const isCJK = s => /[㐀-鿿]/.test(s);
